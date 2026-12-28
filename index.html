@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reply Desk for Makeup Artists</title>
+<meta property="og:title" content="Reply Desk for Makeup Artists">
+<meta property="og:description" content="Never lose a bride to a late reply. Replies, booking calendar and money summary, set up for you.">
+<meta name="description" content="Professional Instagram and WhatsApp replies, a booking calendar and a daily money summary for makeup artists. Built by a working bridal makeup artist.">
+<style>
+  :root { --ink:#2b2321; --brand:#8a5a44; --deep:#4a2a1e; --soft:#f7efe9; --line:#e6d8ce; --muted:#7a6258; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: #fffdfb; line-height: 1.55; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--deep); color: #fff; padding: 56px 0 64px; }
+  header .tag { display: inline-block; font-size: 12.5px; letter-spacing: .6px; text-transform: uppercase; background: rgba(255,255,255,.12); padding: 4px 10px; border-radius: 20px; }
+  h1 { font-family: Georgia, serif; font-weight: normal; font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 16px 0 14px; max-width: 760px; }
+  header p { font-size: 18px; opacity: .9; max-width: 640px; margin: 0 0 26px; }
+  .btn { display: inline-block; background: #fff; color: var(--deep); text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 8px; }
+  .btn.dark { background: var(--brand); color: #fff; }
+  .note { font-size: 13.5px; opacity: .8; margin-top: 12px; }
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-family: Georgia, serif; font-weight: normal; font-size: 30px; color: var(--deep); margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 28px; max-width: 640px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--deep); }
+  .card p { margin: 0; color: #4f403a; font-size: 15px; }
+  .chat { background: var(--soft); border-radius: 12px; padding: 18px; font-size: 14.5px; }
+  .bubble { background: #fff; border-radius: 10px; padding: 10px 12px; margin: 8px 0; max-width: 88%; white-space: pre-line; box-shadow: 0 1px 0 var(--line); }
+  .bubble.in { background: #e9f5e8; margin-left: auto; }
+  .bubble small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 4px; }
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+  .steps li { counter-increment: s; position: relative; padding: 0 0 18px 46px; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .price { text-align: center; }
+  .price .amount { font-family: Georgia, serif; font-size: 40px; color: var(--deep); margin: 6px 0 0; }
+  .price .per { color: var(--muted); font-size: 14px; }
+  .price ul { text-align: left; padding-left: 18px; margin: 16px 0 0; font-size: 14.5px; }
+  .price.best { border: 2px solid var(--brand); }
+  .badge { display: inline-block; background: var(--brand); color: #fff; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 12px; }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 10px 0; background: #fff; }
+  summary { font-weight: 600; cursor: pointer; }
+  footer { padding: 40px 0 90px; text-align: center; color: var(--muted); font-size: 14px; }
+  .guides a { display:block; text-decoration:none; color:inherit; }
+  .guides .card:hover { border-color: var(--brand); }
+  .guides .kw { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.6px; color:var(--brand); background:var(--soft); padding:3px 8px; border-radius:6px; margin-bottom:8px; }
+  .before-after { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .before-after .card h3 { font-size:15px; text-transform:uppercase; letter-spacing:.5px; }
+  .before-after ul { margin:8px 0 0; padding-left:18px; font-size:15px; color:#4f403a; }
+  .sticky { display:none; }
+  @media (max-width:640px){ .before-after{grid-template-columns:1fr} .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;text-align:center;background:var(--brand);color:#fff;font-weight:700;padding:14px;border-radius:10px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.2)} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="tag">For bridal and party makeup artists</span>
+    <h1>Never lose a bride to a late reply.</h1>
+    <p>Professional Instagram and WhatsApp replies in your own rates and words, a booking calendar, and a morning money summary. Set up for you in one call.</p>
+    <a class="btn" href="https://wa.me/918431467660?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Reply%20Desk%20for%20my%20studio">Message us on WhatsApp</a>
+    <p class="note">Built by a working bridal makeup artist and engineer, and used in her own studio first.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Everything a studio manager would do, for less than one party look a month</h2>
+    <p class="lead">You keep doing makeup. The replies, reminders and numbers are organised for you every day.</p>
+    <div class="grid">
+      <div class="card"><h3>Instagram rate buttons</h3><p>Clients tap "Bridal rates" or "Where is your studio?" in your DMs and get your exact answer straight away.</p></div>
+      <div class="card"><h3>Comment "price", get a DM</h3><p>Everyone who comments price, rate or kitna on your reels gets a polite DM asking their date, venue and number of people.</p></div>
+      <div class="card"><h3>No silly auto-replies</h3><p>A forwarded reel or a plain "hi" never gets a robotic "How may I help you". Replies stay respectful and professional.</p></div>
+      <div class="card"><h3>WhatsApp quick replies</h3><p>Type /bridal, /party, /loc or /book and your full, correct message appears. No more typing rates again and again.</p></div>
+      <div class="card"><h3>Booking calendar and team sheet</h3><p>Every booking with date, venue and artist. Clashing dates are flagged, and a printable day-by-day sheet goes to your team.</p></div>
+      <div class="card"><h3>Morning money summary</h3><p>This month's expected earnings, advances received, money still pending, and who has not paid an advance yet.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid" style="align-items:center">
+    <div>
+      <h2>You approve. Nothing goes out on its own.</h2>
+      <p class="lead">For WhatsApp enquiries, a reply is drafted in your words. You check it and tap Send. Payments and dates are never confirmed without you.</p>
+    </div>
+    <div class="chat">
+      <div class="bubble in">Hi, bridal makeup ka rate kya hai? 14 Feb shaadi hai<small>Client</small></div>
+      <div class="bubble">Hello
+Thank you for reaching out
+Could you please share the venue and which functions you need makeup for?
+I will send you the details accordingly<small>Draft, waiting for your tap</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>A normal wedding season, before and after</h2>
+    <p class="lead">The same studio, the same artists. Only the admin work changes.</p>
+    <div class="before-after">
+      <div class="card"><h3>Before</h3><ul><li>Rates typed again for every "price?" comment</li><li>Brides wait hours while you are doing a makeup</li><li>Advances spread across GPay, PhonePe and cash</li><li>The calendar lives in your head and old chats</li><li>Quiet clients are never followed up</li></ul></div>
+      <div class="card"><h3>After</h3><ul><li>Every enquiry gets your exact rates in seconds</li><li>A polite first reply is ready for your one tap</li><li>One list of who paid, how much and what is pending</li><li>Clashing dates flagged before you say yes</li><li>Follow-up reminders after 2 to 3 days</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap guides">
+    <h2>Free guides</h2>
+    <p class="lead">Each one has a fix you can do yourself today, at no cost. Start here even if you never buy anything.</p>
+    <div class="grid">
+      <a href="https://juhiagl8.github.io/itsjuhi-guides/late-replies.pdf"><div class="card"><span class="kw">LATE</span><h3>Brides who stop replying after asking your price</h3><p>Rate buttons and an away message, set up in 10 minutes.</p></div></a>
+      <a href="https://juhiagl8.github.io/itsjuhi-guides/price-comments.pdf"><div class="card"><span class="kw">PRICE</span><h3>Typing the same rates again and again</h3><p>Comment DMs and WhatsApp quick replies.</p></div></a>
+      <a href="https://juhiagl8.github.io/itsjuhi-guides/advance.pdf"><div class="card"><span class="kw">ADVANCE</span><h3>Not knowing who has paid the advance</h3><p>One simple list that answers it in seconds.</p></div></a>
+      <a href="https://juhiagl8.github.io/itsjuhi-guides/date-clash.pdf"><div class="card"><span class="kw">DATES</span><h3>Double bookings and team confusion</h3><p>One calendar and a day-by-day team sheet.</p></div></a>
+      <a href="https://juhiagl8.github.io/itsjuhi-guides/ghosting.pdf"><div class="card"><span class="kw">FOLLOWUP</span><h3>Clients who go quiet after your quote</h3><p>The exact polite follow-up message to send.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Setup takes about 10 minutes of your time</h2>
+    <p class="lead">You already have your rate list and FAQs. We use them word for word.</p>
+    <ol class="steps">
+      <li><b>Send us your rate list and FAQ messages</b>, exactly as you send them to clients today.</li>
+      <li><b>We set everything up</b>: Instagram buttons, comment DMs, WhatsApp quick replies, rate card and calendar.</li>
+      <li><b>You check every message</b> before it goes live and change anything you like.</li>
+      <li><b>From the next morning</b>, your money summary and reminders start.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Simple pricing</h2>
+    <p class="lead">No contract. Your clients and their numbers always stay yours.</p>
+    <div class="grid">
+      <div class="card price"><b>Monthly</b><p class="amount">₹399</p><p class="per">per month</p>
+        <ul><li>Instagram buttons and comment DMs</li><li>WhatsApp quick replies</li><li>Rate card, calendar, team sheet</li><li>One-time setup ₹999</li></ul></div>
+      <div class="card price best"><span class="badge">Pay once for the year</span><p class="amount">₹3,999</p><p class="per">per year, setup free</p>
+        <ul><li>Everything in Monthly</li><li>Free setup</li><li>Two months free</li><li>Rate changes updated for you</li></ul></div>
+      <div class="card price"><b>Pro</b><p class="amount">₹999</p><p class="per">per month</p>
+        <ul><li>Everything in Monthly</li><li>Reply drafts for every WhatsApp enquiry</li><li>Morning money summary</li><li>Follow-up reminders</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Do I need to be good with technology?</summary><p>No. Send us your rate texts and we do the rest. You keep using Instagram and WhatsApp as you do today.</p></details>
+    <details><summary>Will it reply to clients without asking me?</summary><p>Only your fixed answers (rate buttons, comment DMs) go out automatically, in your exact words. Everything else waits for your tap.</p></details>
+    <details><summary>Will my WhatsApp number change?</summary><p>No. Your number, chats and contacts stay as they are.</p></details>
+    <details><summary>Can I change my rates later?</summary><p>Yes. Send us the new rates and we update every message.</p></details>
+  </div>
+</section>
+
+<footer>
+  <a class="btn dark" href="https://wa.me/918431467660?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Reply%20Desk%20for%20my%20studio">Message us on WhatsApp</a>
+  <p>Reply Desk · by @itsjuhi.ai</p>
+</footer>
+<a class="sticky" href="https://wa.me/918431467660?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Reply%20Desk%20for%20my%20studio">Message us on WhatsApp</a>
+</body>
+</html>
